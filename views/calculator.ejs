@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Calculator</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>🌈 Fun Calculator for Kids! 🎨</h1>
+        
+        <form action="/calculate" method="POST" class="calculator-form">
+            <div class="input-group">
+                <label for="number1">First Number:</label>
+                <input type="number" 
+                       id="number1" 
+                       name="number1" 
+                       value="<%= number1 %>" 
+                       placeholder="Enter first number"
+                       required
+                       step="any">
+            </div>
+
+            <div class="input-group">
+                <label for="operation">Choose Operation:</label>
+                <select id="operation" name="operation">
+                    <option value="add" <%= operation === 'add' ? 'selected' : '' %>>Add ➕</option>
+                    <option value="subtract" <%= operation === 'subtract' ? 'selected' : '' %>>Subtract ➖</option>
+                    <option value="multiply" <%= operation === 'multiply' ? 'selected' : '' %>>Multiply ✖️</option>
+                    <option value="divide" <%= operation === 'divide' ? 'selected' : '' %>>Divide ➗</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="number2">Second Number:</label>
+                <input type="number" 
+                       id="number2" 
+                       name="number2" 
+                       value="<%= number2 %>" 
+                       placeholder="Enter second number"
+                       required
+                       step="any">
+            </div>
+
+            <button type="submit" class="calculate-btn">Calculate! 🎯</button>
+        </form>
+
+        <% if (error) { %>
+            <div class="error-message">
+                <p>😕 <%= error %></p>
+            </div>
+        <% } %>
+
+        <% if (result !== null) { %>
+            <div class="result-container">
+                <h2>Result: 🎉</h2>
+                <p class="result"><%= result %></p>
+            </div>
+        <% } %>
+    </div>
+</body>
+</html>

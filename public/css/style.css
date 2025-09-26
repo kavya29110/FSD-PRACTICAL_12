@@ -1,0 +1,133 @@
+/* Base styles */
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-container {
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    text-align: center;
+    color: #ff6b6b;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Form styles */
+.calculator-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-size: 1.2em;
+    color: #4a4a4a;
+}
+
+input, select {
+    padding: 12px;
+    border: 3px solid #ffd93d;
+    border-radius: 10px;
+    font-size: 1.1em;
+    font-family: inherit;
+    background-color: #fff;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #ff6b6b;
+}
+
+select {
+    cursor: pointer;
+}
+
+/* Button styles */
+.calculate-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2em;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    font-family: inherit;
+    margin-top: 10px;
+}
+
+.calculate-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.02);
+}
+
+/* Result styles */
+.result-container {
+    text-align: center;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e8f5e9;
+    border-radius: 10px;
+}
+
+.result-container h2 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.result {
+    font-size: 2em;
+    color: #2e7d32;
+    margin: 0;
+}
+
+/* Error message styles */
+.error-message {
+    background-color: #ffebee;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.error-message p {
+    color: #c62828;
+    margin: 0;
+    font-size: 1.1em;
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+    .calculator-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    input, select, .calculate-btn {
+        font-size: 1em;
+    }
+}
